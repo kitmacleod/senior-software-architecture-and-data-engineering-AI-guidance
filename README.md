@@ -4,7 +4,7 @@ A practical, versioned instruction set for using Microsoft Copilot as a senior s
 
 This repository contains two complementary artefacts:
 
-- [`copilot-notebook-instructions.md`](copilot-notebook-instructions.md): concise, persistent behavioural instructions for a Copilot notebook.
+- [`copilot-notebook-instructions-for-software-architecture-and-data-engineering.md`](copilot-notebook-instructions-for-software-architecture-and-data-engineering.md): concise, persistent behavioural instructions for a Copilot notebook.
 - [`engineering-playbook.md`](engineering-playbook.md): detailed engineering methods, quality gates, templates, and reusable prompts.
 
 The design is informed by Addy Osmani's [`agent-skills`](https://github.com/addyosmani/agent-skills/tree/main) lifecycle and adapts it for Copilot notebooks, where persistent instructions, notebook sources, and project-specific evidence play different roles.
