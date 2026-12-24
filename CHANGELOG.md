@@ -11,9 +11,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Validate the instructions against representative Copilot notebook tasks.
 - Record product-specific constraints discovered during practical use.
 - Consider lightweight templates for project brief, data contract, risk log, and decision log.
-- Decide and document the repository licence.
 
-## [1.0.0] - 2026-11-09
+### Fixed
+
+- Corrected the instructions file name in the README and playbook after it was renamed on 8 December 2026.
+- Replaced the placeholder links in this changelog.
+- Removed the open question about a licence. The repository uses the MIT licence.
+- Made spelling consistent (authorisation).
+
+## 1.0.0 - 2026-11-09
 
 ### Added
 
@@ -55,5 +61,4 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 - Used British English consistently.
 - Avoided claiming that notebook instructions are guaranteed to be enforced or that Copilot can run, test, deploy, or inspect systems without appropriate tools and evidence.
 
-[Unreleased]: https://github.com/OWNER/REPOSITORY/compare/v1.0.0...HEAD
-[1.0.0]: https://github.com/OWNER/REPOSITORY/releases/tag/v1.0.0
+[Unreleased]: https://github.com/kitmacleod/senior-software-architecture-and-data-engineering-AI-guidance/commits/main

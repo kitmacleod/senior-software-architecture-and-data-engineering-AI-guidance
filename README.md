@@ -31,7 +31,7 @@ The repository separates guidance into three layers.
 
 ### 1. Notebook instructions
 
-`copilot-notebook-instructions.md` defines behaviour that should apply across most substantial tasks:
+`copilot-notebook-instructions-for-software-architecture-and-data-engineering.md` defines behaviour that should apply across most substantial tasks:
 
 - role and engineering principles;
 - instruction and evidence priority;
@@ -76,7 +76,7 @@ Project-specific requirements and accepted decisions should take precedence over
 ## Recommended Copilot notebook setup
 
 1. Create a Copilot notebook for the project or engineering workstream.
-2. Paste the contents of `copilot-notebook-instructions.md` into the notebook instruction field, subject to the limits and behaviour of your Copilot environment.
+2. Paste the contents of `copilot-notebook-instructions-for-software-architecture-and-data-engineering.md` into the notebook instruction field, subject to the limits and behaviour of your Copilot environment.
 3. Add `engineering-playbook.md` as a notebook source.
 4. Add the relevant project-specific sources.
 5. For consequential tasks, name the working mode and relevant playbook sections in the prompt.
@@ -108,7 +108,7 @@ Copilot should select the smallest suitable mode or combination of modes rather 
 |---|---|
 | [`README.md`](README.md) | Repository purpose, structure, setup, and contribution guidance |
 | [`CHANGELOG.md`](CHANGELOG.md) | Version history and material changes |
-| [`copilot-notebook-instructions.md`](copilot-notebook-instructions.md) | Persistent Copilot notebook behaviour |
+| [`copilot-notebook-instructions-for-software-architecture-and-data-engineering.md`](copilot-notebook-instructions-for-software-architecture-and-data-engineering.md) | Persistent Copilot notebook behaviour |
 | [`engineering-playbook.md`](engineering-playbook.md) | Detailed engineering methods, templates, and prompts |
 
 ## Principles

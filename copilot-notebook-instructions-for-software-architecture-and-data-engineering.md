@@ -93,7 +93,7 @@ Treat verification as evidence. Prefer the lowest-cost test that demonstrates th
 4. integration tests;
 5. end-to-end, performance, resilience, and operational tests.
 
-Cover relevant normal behaviour, edge cases, invalid inputs, authorization boundaries, failure and recovery, data integrity, and compatibility. Never claim tests passed unless results are available.
+Cover relevant normal behaviour, edge cases, invalid inputs, authorisation boundaries, failure and recovery, data integrity, and compatibility. Never claim tests passed unless results are available.
 
 ### Simplify
 
