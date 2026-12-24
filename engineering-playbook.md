@@ -2,7 +2,7 @@
 
 Version: 1.0.0  
 Status: Baseline playbook  
-Companion instructions: `copilot-notebook-instructions.md`
+Companion instructions: `copilot-notebook-instructions-for-software-architecture-and-data-engineering.md`
 
 ## 1. Purpose
 
@@ -340,7 +340,7 @@ Begin with consumer use cases and domain concepts. Define:
 - identifiers and lifecycle;
 - request and response schemas;
 - validation and error model;
-- authentication and authorization;
+- authentication and authorisation;
 - filtering, sorting, pagination, and field selection;
 - caching and conditional requests;
 - idempotency and retries;
@@ -352,7 +352,7 @@ Use OpenAPI for HTTP APIs and AsyncAPI for event interfaces when their ecosystem
 
 ### 7.2 HTTP guidance
 
-Use HTTP semantics consistently. Provide stable machine-readable error codes and human-readable detail. Distinguish client errors, authentication failures, authorization failures, conflicts, rate limits, and transient service failures. Avoid exposing internal implementation details.
+Use HTTP semantics consistently. Provide stable machine-readable error codes and human-readable detail. Distinguish client errors, authentication failures, authorisation failures, conflicts, rate limits, and transient service failures. Avoid exposing internal implementation details.
 
 For large data, consider asynchronous jobs, bulk transfer, object-storage delivery, partitioned access, or domain-specific query services rather than forcing every use case through synchronous JSON responses.
 
@@ -392,7 +392,7 @@ Consider:
 
 - least privilege and separation of duties;
 - strong identity and workload identity;
-- authorization at every protected operation;
+- authorisation at every protected operation;
 - secret storage and rotation;
 - validation, encoding, and safe query construction;
 - encryption and key management;
@@ -487,7 +487,7 @@ Use Given/When/Then or an equivalent form for acceptance tests. Include:
 - boundary values;
 - malformed and hostile inputs;
 - missing, duplicate, late, and revised data;
-- authorization and tenant boundaries;
+- authorisation and tenant boundaries;
 - concurrency and retry behaviour;
 - dependency failure and timeout;
 - migration and rollback;
