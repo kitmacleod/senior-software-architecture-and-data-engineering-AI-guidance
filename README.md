@@ -1,5 +1,7 @@
 # Copilot Engineering Instructions and Playbook
 
+> **This repository has been replaced.** Use the shorter, newer guide: [Design or review a data system](https://kitmacleod.github.io/ai-guidance/guides/design-data-system/). This version stays here for reference and won't be updated.
+
 A practical, versioned instruction set for using Microsoft Copilot as a senior software architecture and data-engineering assistant.
 
 This repository contains two complementary artefacts:
